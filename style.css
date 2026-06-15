@@ -19,7 +19,8 @@ h1,
 .analysis,
 .tools,
 .job-title,
-.location {
+.location,
+.description {
   margin-bottom: 12px;
 }
 
